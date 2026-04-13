@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- FULL SCREEN OSM MAP -->
+    <org.osmdroid.views.MapView
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <!-- BUTTONS ROW -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:orientation="horizontal"
+        android:layout_marginBottom="70dp">
+
+        <!-- Clear Route Button -->
+        <Button
+            android:id="@+id/fabClearRoute"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="Clear Route"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D32F2F"
+            android:stateListAnimator="@null"
+            android:layout_marginEnd="8dp"
+            android:visibility="gone"
+            app:cornerRadius="50dp"/>
+
+        <!-- My Location Button -->
+        <Button
+            android:id="@+id/fabMyLocation"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="My Location"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#16A34A"
+            android:stateListAnimator="@null"
+            app:cornerRadius="50dp"/>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Megaphone body -->
+    <path
+        android:fillColor="#B2C9BC"
+        android:pathData="M38,14 L38,50 L28,44 L16,44 L16,26 L28,26 Z"/>
+
+    <!-- Megaphone horn/bell -->
+    <path
+        android:fillColor="#95A89F"
+        android:pathData="M38,14 Q52,22 52,32 Q52,42 38,50 Z"/>
+
+    <!-- Speaker stand / pole -->
+    <path
+        android:fillColor="#B2C9BC"
+        android:pathData="M16,26 Q12,26 12,30 L12,40 Q12,44 16,44 Z"/>
+
+    <!-- Sound waves -->
+    <path
+        android:strokeColor="#B2C9BC"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M55,24 Q59,28 59,32 Q59,36 55,40"/>
+
+    <path
+        android:strokeColor="#D1DDD8"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M57,20 Q63,26 63,32 Q63,38 57,44"/>
+
+    <!-- Small dots below to hint "empty / nothing" -->
+    <path
+        android:fillColor="#D1DDD8"
+        android:pathData="M24,52 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <path
+        android:fillColor="#D1DDD8"
+        android:pathData="M32,54 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <path
+        android:fillColor="#D1DDD8"
+        android:pathData="M40,52 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+
+</vector>

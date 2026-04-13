@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4F1">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/previous"
+            android:padding="4dp"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Terms and Conditions"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#1B4332"
+            android:layout_marginStart="12dp"/>
+
+    </LinearLayout>
+
+    <!-- CONTENT -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="60dp"
+        android:paddingBottom="24dp"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TERMS AND CONDITIONS"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bantay Mobile Application"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#52796F"
+                android:layout_marginBottom="2dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Effective Date: March 26, 2026"
+                android:textSize="12sp"
+                android:textColor="#9E9E9E"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="By downloading and using Bantay, you agree to these Terms and Conditions. If you do not agree, please do not use the app. These terms are governed by the laws of the Republic of the Philippines."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1. About Bantay"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bantay is an emergency preparedness app that provides:\n\n• Real-time emergency alerts\n• Family safety tracking\n• Evacuation checklist\n• Barangay maps\n• Official barangay announcements\n\nThe app supports the barangay\'s duty to protect residents under the Local Government Code of 1991 (Republic Act No. 7160) and the Disaster Risk Reduction and Management Act of 2010 (Republic Act No. 10121)."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2. Your Account"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="When you register, you agree to:\n\n• Provide accurate and truthful information\n• Keep your login credentials confidential\n• Take responsibility for all activity under your account\n\nProviding false information may result in account suspension and may be considered a violation of the Revised Penal Code of the Philippines."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3. Acceptable Use"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="You must use Bantay only for its intended purpose. The following are strictly prohibited:\n\n• Reporting a false emergency status\n• Gaining unauthorized access to other accounts\n• Harassing or impersonating other users or barangay officials\n• Any activity that violates Philippine law, including the Cybercrime Prevention Act of 2012 (Republic Act No. 10175)\n\nViolations may result in account suspension or legal action."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4. Emergency Alerts"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Alerts are issued by authorized barangay personnel only (captain). Bantay does not independently verify emergency information. Always follow official instructions from barangay authorities during emergencies."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5. Family Tracking"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="You may only track family members who have given their consent to be tracked. Tracking someone without their knowledge may violate the Data Privacy Act of 2012 (Republic Act No. 10173)."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="6. Evacuation Checklist"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="The checklist is a general preparedness guide only. It does not constitute official emergency advice. Always follow instructions from the barangay and agencies such as the NDRRMC during actual emergencies."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="7. Maps"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Map data is provided by OSMDroid and is subject to their own Terms of Service. Bantay does not guarantee the real-time accuracy of map data. Always follow official evacuation instructions during emergencies."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="8. Limitation of Liability"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bantay and its developers are not liable for:\n\n• Missed alerts due to disabled notifications or poor connectivity\n• Inaccurate map or checklist information\n• Decisions made based on app content during an emergency\n• System downtime or interruptions\n\nBantay is a supplementary tool and does not replace official emergency response systems."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="9. Intellectual Property"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="All content and materials in Bantay are protected under the Intellectual Property Code of the Philippines (Republic Act No. 8293). Unauthorized use, copying, or distribution is prohibited."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10. Account Suspension"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your account may be suspended or terminated if you:\n\n• Provide false information\n• Violate these Terms\n• Misuse the app\'s features\n• Attempt to compromise the app\'s security"
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="11. Changes to These Terms"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="We may update these Terms at any time. Changes will be posted in the app. Continued use of Bantay after updates means you accept the revised Terms."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12. Contact Us"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="For questions or concerns, reach us at:\n\n• Email: bantaydev@gmail.com\n• Phone: 09151231231\n• Address: SWU PHINMA Urgello St."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

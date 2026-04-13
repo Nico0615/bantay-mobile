@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4F1">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/previous"
+            android:padding="4dp"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Privacy Policy"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#1B4332"
+            android:layout_marginStart="12dp"/>
+
+    </LinearLayout>
+
+    <!-- CONTENT -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="60dp"
+        android:paddingBottom="24dp"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PRIVACY POLICY"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bantay Mobile Application"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#52796F"
+                android:layout_marginBottom="2dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Effective Date: March 26, 2026"
+                android:textSize="12sp"
+                android:textColor="#9E9E9E"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bantay is committed to protecting your privacy. By using this app, you agree to the collection and use of your information as described in this policy, in compliance with the Data Privacy Act of 2012 (Republic Act No. 10173)."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Section 1 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1. What We Collect"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="We collect the following information when you use Bantay:\n\n• Personal information (name, address, phone number, email)\n• Photos\n• Real-time location data\n• Family member information linked to your account"
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Section 2 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2. Why We Collect It"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your information is used to:\n\n• Verify your identity\n• Send emergency alerts and barangay announcements\n• Enable family safety tracking\n• Display maps and evacuation information\n• Improve app performance and security"
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Section 3 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3. Location Data"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bantay uses your real-time location for family tracking and map features. Your location is only visible to family members you have added. You can turn off location access anytime in your device settings, though some features may not work without it."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Section 4 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4. Data Storage and Security"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your data is securely stored using Firebase (Google). Only authorized barangay staff and system developers can access it. We follow reasonable security practices to keep your data safe, in line with NPC Circular No. 16-01."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Section 5 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5. Third-Party Services"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bantay uses the following third-party services:\n\n• Google Login – for sign-in\n• Firebase – for data storage and notifications\n• OSMDroid – for map and location features\n\nThese services have their own privacy policies. We recommend reviewing Google\'s Privacy Policy for more details."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Section 6 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="6. Data Sharing"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="We do not sell or share your personal data with third parties for commercial purposes. Your data may only be disclosed if required by law or during an emergency situation where someone\'s safety is at risk."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Section 7 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="7. Your Rights"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Under the Data Privacy Act of 2012, you have the right to:\n\n• Access and review your personal data\n• Edit your personal information\n• Request deletion of your data (subject to legal requirements)\n• File a complaint with the National Privacy Commission at www.privacy.gov.ph"
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Section 8 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="8. Data Retention"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="We keep your data only for as long as necessary to provide our services or as required by law. Once no longer needed, your data will be securely deleted or anonymized."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Section 9 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="9. Children\'s Privacy"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bantay is intended for users 18 years old and above. Minors may not register without parental or guardian consent, in accordance with Republic Act No. 7610."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Section 10 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10. Changes to This Policy"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="We may update this policy from time to time. Any changes will be posted in the app. Continued use of Bantay after updates means you accept the revised policy."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Section 11 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="11. Contact Us"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1B4332"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="For questions or concerns about this Privacy Policy, reach us at:\n\n• Email: bantaydev@gmail.com\n• Phone: 09151231231\n• Address: SWU PHINMA Urgello St.\n\nYou may also contact the National Privacy Commission at www.privacy.gov.ph."
+                android:textSize="13sp"
+                android:textColor="#2D2D2D"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="20dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

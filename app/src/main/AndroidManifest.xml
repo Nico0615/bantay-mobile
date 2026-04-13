@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32"
+        tools:ignore="ScopedStorage"/>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:forceDarkAllowed="false"
+        android:theme="@style/Theme.BantayApp">
+
+        <!-- Splash Screen - LAUNCHER -->
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.BantayApp">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Main host activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"/>
+
+        <activity android:name=".activities.LoginActivity" android:exported="false"/>
+        <activity android:name=".activities.RegisterActivity" android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".activities.PostAnnouncementActivity" android:exported="false"/>
+        <activity android:name=".activities.PostAlertActivity" android:exported="false"/>
+        <activity android:name=".activities.FullScreenImageActivity" android:exported="false"/>
+        <activity android:name=".activities.FamilyTrackingActivity" android:exported="false"/>
+        <activity android:name=".activities.EditProfileActivity" android:exported="false"/>
+        <activity android:name=".activities.GoogleBarangayPickerActivity" android:exported="false"/>
+        <activity android:name=".activities.SuperAdminDashboardActivity" android:exported="false"/>
+        <activity android:name=".activities.FamilyMemberMapActivity" android:exported="false"/>
+        <activity android:name=".activities.PrivacyPolicyActivity" android:exported="false"/>
+        <activity android:name=".activities.TermsAndConditionsActivity" android:exported="false"/>
+
+        <!-- FCM Service -->
+        <service
+            android:name=".services.BantayFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+
+        <!-- Location Tracking Service -->
+        <service
+            android:name=".services.LocationTrackingService"
+            android:foregroundServiceType="location"
+            android:exported="false"/>
+
+    </application>
+
+</manifest>

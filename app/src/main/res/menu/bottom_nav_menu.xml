@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_nav_home_selector"
+        android:title="Home"/>
+
+    <item
+        android:id="@+id/nav_alerts"
+        android:icon="@drawable/ic_nav_alerts_selector"
+        android:title="Alerts"/>
+
+    <item
+        android:id="@+id/nav_maps"
+        android:icon="@drawable/ic_nav_maps_selector"
+        android:title="Maps"/>
+
+    <item
+        android:id="@+id/nav_checklist"
+        android:icon="@drawable/ic_nav_checklist_selector"
+        android:title="Checklist"/>
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_nav_profile_selector"
+        android:title="Profile"/>
+
+</menu>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Clipboard body filled -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M6,3 C4.895,3 4,3.895 4,5 L4,19 C4,20.105 4.895,21 6,21 L18,21 C19.105,21 20,20.105 20,19 L20,5 C20,3.895 19.105,3 18,3 Z"/>
+    <!-- Top tab filled darker -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M8,1 L16,1 L16,5 L8,5 Z"/>
+    <!-- Checkmark white -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M8,11 L10.5,13.5 L16,8"/>
+    <!-- Bottom line white -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M8,16 L13,16"/>
+</vector>
